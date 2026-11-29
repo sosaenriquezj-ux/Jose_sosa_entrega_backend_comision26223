@@ -1,0 +1,64 @@
+body {
+    background-color: #f8f9fa;
+}
+
+.page-header {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 3.5rem;
+}
+
+.page-title {
+    margin: 0;
+    text-align: center;
+    text-decoration: underline;
+    text-decoration-color: #8bcf9b;
+    text-decoration-thickness: 3px;
+    text-underline-offset: 0.3em;
+}
+
+.brand-logo {
+    position: absolute;
+    top: 0;
+    right: 0;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #355b3e;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+}
+
+.brand-logo__mark {
+    display: grid;
+    width: 2.5rem;
+    height: 2.5rem;
+    place-items: center;
+    border: 2px solid #8bcf9b;
+    border-radius: 50%;
+    background-color: #e2f4e6;
+    color: #355b3e;
+    font-size: 0.9rem;
+    letter-spacing: 0;
+}
+
+.table thead th {
+    background-color: #b7e4c1;
+    color: #24452d;
+}
+
+@media (max-width: 576px) {
+    .page-header {
+        justify-content: flex-start;
+        align-items: flex-end;
+        padding-top: 3.25rem;
+    }
+
+    .page-title {
+        text-align: left;
+        font-size: 1.65rem;
+    }
+}
